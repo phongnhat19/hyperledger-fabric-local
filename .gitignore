@@ -1,0 +1,7 @@
+# Created by scripts/bootstrap.sh (install-fabric.sh)
+fabric-samples/
+install-fabric.sh
+*.tar.gz
+
+# Environment variables
+.env

@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: Apache-2.0
+#
+# Hyperledger Fabric test network — compose include (reference)
+#
+# The supported way to start the full stack (Fabric CAs, cryptogen/cfssl enrollment,
+# genesis, channel creation, peers, orderer) is the official test-network script:
+#   ./scripts/bootstrap.sh
+#   ./scripts/up.sh
+#
+# That script runs docker compose with the correct file order and prerequisites
+# (see hyperledger/fabric-samples test-network/network.sh).
+#
+# After the network has been created once, you can use this file from docker/fabric
+# to align with the same compose definitions (optional; for restarts / inspection).
+# Requires: fabric-samples/ from bootstrap.sh
+#
+# Reference (Fabric docs / Context7): fabric-samples/test-network, install-fabric.sh
+
+name: hyperledger-fabric-local
+
+include:
+  - path: fabric-samples/test-network/compose/compose-ca.yaml
+  - path: fabric-samples/test-network/compose/compose-test-net.yaml
+  - path: fabric-samples/test-network/compose/docker/docker-compose-test-net.yaml
