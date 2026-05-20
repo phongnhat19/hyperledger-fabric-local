@@ -1,0 +1,8 @@
+request_id: example-relayer-mirror
+identity_name: ndarelayer-mirror
+identity_folder: NDARelayerMirror@org1.example.com
+org: org1
+role: mirror
+requested_by: NDA Team (example)
+notes: Replace with a real request; do not commit private keys.
+csr_file: identity.csr.pem
